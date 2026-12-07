@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>クレジット | 神木チャンネル</title>
+<meta name="description" content="神木チャンネル公式サイトのクレジット。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  :root {
+    --bg:#0b0b0f; --surface:#141419; --surface2:#101014; --border:#26262e;
+    --text:#f5f5f7; --sub:#b9b9c4; --muted:#8e8e99;
+    --acc:#4da3ff; --acc2:#38bdf8;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg:#f5f5f7; --surface:#ffffff; --surface2:#ececf1; --border:#e0e0e8;
+      --text:#1c1c22; --sub:#55555f; --muted:#8a8a94;
+      --acc:#2f7fe0; --acc2:#0ea5e9;
+    }
+  }
+  html { scroll-behavior:smooth; }
+  body {
+    font-family:"Poppins","Noto Sans JP",sans-serif;
+    background:var(--bg); color:var(--text);
+    min-height:100vh; padding:96px 20px 0;
+    display:flex; flex-direction:column; align-items:center;
+  }
+  main { width:100%; max-width:720px; flex:1; }
+  @keyframes fadeUp { from { opacity:0; transform:translateY(14px);} to { opacity:1; transform:translateY(0);} }
+  .fu { opacity:0; animation:fadeUp .6s cubic-bezier(.22,.8,.32,1) forwards; }
+  header {
+    position:fixed; top:0; left:0; right:0; z-index:100;
+    background:color-mix(in srgb, var(--bg) 82%, transparent);
+    backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--border);
+  }
+  .header-in { max-width:720px; margin:0 auto; padding:14px 20px; display:flex; align-items:center; gap:18px; }
+  .logo { font-size:17px; font-weight:800; letter-spacing:.02em; color:var(--text); text-decoration:none; white-space:nowrap; }
+  .logo span { color:var(--acc); }
+  nav { margin-left:auto; display:flex; gap:4px; overflow-x:auto; }
+  nav a {
+    color:var(--sub); text-decoration:none; font-size:13px; font-weight:600;
+    padding:8px 12px; border-radius:999px; white-space:nowrap; transition:background .18s, color .18s;
+  }
+  nav a:hover { color:var(--text); }
+  nav a.active { background:var(--surface2); color:var(--text); }
+  .tag { font-size:11px; letter-spacing:.28em; text-transform:uppercase; color:var(--muted); }
+  h1 { font-size:36px; font-weight:800; letter-spacing:.01em; line-height:1.25; }
+  h2.sec { font-size:13px; letter-spacing:.24em; text-transform:uppercase; color:var(--muted); margin:44px 0 6px; font-weight:600; }
+  .lead { margin-top:14px; font-size:15px; line-height:1.9; color:var(--sub); }
+  .avatars { display:flex; gap:14px; margin-bottom:24px; }
+  .avatars img { width:88px; height:88px; border-radius:28px; object-fit:cover; border:1px solid var(--border); background:var(--surface); }
+  .card {
+    background:var(--surface); border:1px solid var(--border); border-radius:22px;
+    padding:22px; margin-top:14px;
+  }
+  .card h3 { font-size:16px; font-weight:700; margin-bottom:8px; }
+  .card p { font-size:14px; line-height:1.9; color:var(--sub); }
+  .notice-card { border-color:color-mix(in srgb, var(--acc) 45%, var(--border)); }
+  .rows { display:flex; flex-direction:column; margin-top:8px; }
+  .row {
+    display:flex; align-items:center; gap:14px; padding:17px 4px;
+    text-decoration:none; color:var(--text);
+    border-top:1px solid var(--border); transition:padding-left .18s ease;
+  }
+  .row:last-child { border-bottom:1px solid var(--border); }
+  a.row:hover { padding-left:10px; }
+  .row .thumb { width:112px; aspect-ratio:16/9; object-fit:cover; border-radius:12px; flex:none; background:var(--surface2); }
+  .row .name { font-size:15px; font-weight:600; letter-spacing:.02em; }
+  .row .meta { margin-left:auto; font-size:12px; color:var(--muted); font-weight:500; text-align:right; flex:none; }
+  .row .date { font-size:12px; color:var(--muted); flex:none; font-weight:500; }
+  .row .arrow { font-size:14px; color:var(--muted); margin-left:6px; }
+  .btn {
+    display:inline-block; font-family:inherit; font-size:14px; font-weight:600; cursor:pointer;
+    border-radius:999px; padding:12px 24px; border:1px solid var(--border);
+    background:var(--surface); color:var(--text); text-decoration:none; transition:transform .15s;
+  }
+  .btn:active { transform:scale(.97); }
+  .btn.primary { background:var(--acc); border-color:var(--acc); color:#fff; }
+  .btn-row { margin-top:20px; display:flex; gap:10px; flex-wrap:wrap; }
+  .member-card { display:flex; gap:20px; align-items:flex-start; }
+  .member-card img { width:120px; height:120px; border-radius:30px; object-fit:cover; border:1px solid var(--border); flex:none; background:var(--surface); }
+  .member-card .m-name { font-size:24px; font-weight:800; }
+  .member-card .m-comment { margin-top:6px; font-size:14px; color:var(--text); line-height:1.8; }
+  .prof { margin-top:14px; width:100%; }
+  .prof .prow { display:flex; gap:14px; padding:10px 2px; border-top:1px solid var(--border); font-size:14px; }
+  .prof .prow .k { color:var(--muted); font-weight:600; width:64px; flex:none; }
+  .prof .prow .v { color:var(--sub); }
+  .prof .prow .v a { color:var(--acc); text-decoration:none; }
+  .badge { display:inline-block; font-size:11px; font-weight:700; padding:3px 10px; border-radius:999px; background:color-mix(in srgb, var(--acc) 16%, transparent); color:var(--acc); margin-left:8px; vertical-align:middle; }
+  .news-body { display:none; padding:4px 4px 18px; font-size:14px; line-height:1.9; color:var(--sub); white-space:pre-wrap; }
+  .news-item.open .news-body { display:block; }
+  .credit-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:14px; margin-top:14px; }
+  .credit-grid .card { margin-top:0; }
+  .credit-grid .c-name { font-size:15px; font-weight:700; }
+  .credit-grid .c-desc { font-size:13px; color:var(--sub); margin-top:5px; line-height:1.7; }
+  .credit-grid a { color:var(--acc); font-size:12px; text-decoration:none; }
+  footer { width:100%; max-width:720px; margin-top:56px; padding:26px 0 34px; border-top:1px solid var(--border); font-size:12px; letter-spacing:.14em; color:var(--muted); text-transform:uppercase; }
+  footer .f-links { margin-top:10px; display:flex; gap:16px; }
+  footer a { color:var(--sub); text-decoration:none; letter-spacing:.02em; text-transform:none; font-size:13px; }
+  .empty { padding:22px 4px; color:var(--muted); font-size:14px; border-top:1px solid var(--border); }
+  @media (max-width:560px) {
+    h1 { font-size:29px; }
+    .member-card { flex-direction:column; }
+    .row .thumb { width:88px; }
+    body { padding-top:118px; }
+    .header-in { flex-wrap:wrap; gap:8px; }
+    nav { margin-left:0; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="header-in">
+    <a class="logo" href="index.html">神木<span>チャンネル</span></a>
+    <nav>
+      <a href="index.html">ホーム</a>
+      <a href="member.html">メンバー</a>
+      <a href="news.html">お知らせ</a>
+      <a href="url.html">URL</a>
+      <a href="credit.html" class="active">クレジット</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+<p class="tag fu">Credit</p>
+<h1 class="fu" style="animation-delay:.06s">クレジット</h1>
+<p class="lead fu" style="animation-delay:.1s">このサイトで使用している素材・サービス</p>
+<div class="credit-grid fu" style="animation-delay:.16s"><div class="card"><div class="c-name">Google Fonts</div><div class="c-desc">Poppins / Noto Sans JP</div><a href="https://fonts.google.com/" target="_blank" rel="noopener">fonts.google.com</a></div><div class="card"><div class="c-name">GitHub API</div><div class="c-desc">お知らせデータの取得</div><a href="https://github.com/" target="_blank" rel="noopener">github.com</a></div><div class="card"><div class="c-name">YouTube RSS</div><div class="c-desc">最新動画の取得</div><a href="https://www.youtube.com/@kamiki-ch" target="_blank" rel="noopener">youtube.com/@kamiki-ch</a></div><div class="card"><div class="c-name">Cloudflare Pages</div><div class="c-desc">ホスティング</div><a href="https://pages.cloudflare.com/" target="_blank" rel="noopener">pages.cloudflare.com</a></div><div class="card"><div class="c-name">GitHub Pages</div><div class="c-desc">ホスティング（テスト環境）</div><a href="https://pages.github.com/" target="_blank" rel="noopener">pages.github.com</a></div>
+</div>
+<div class="card fu" style="animation-delay:.22s;text-align:center">
+  <p>このサイトは神木チャンネルによって運営されています。</p>
+</div>
+
+</main>
+<footer>
+  <div>© 2026 神木チャンネル</div>
+  <div class="f-links">
+    <a href="https://www.youtube.com/@kamiki-ch" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://lin.ee/ZQ6s0yI" target="_blank" rel="noopener">公式LINE</a>
+    <a href="url.html">URL一覧</a>
+  </div>
+</footer>
+</body>
+</html>
